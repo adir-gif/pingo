@@ -1,0 +1,82 @@
+{
+  "common": {
+    "appName": "פינגו",
+    "continue": "המשך",
+    "back": "חזרה",
+    "done": "סיום",
+    "save": "שמירה",
+    "cancel": "ביטול",
+    "next": "הבא",
+    "loading": "רגע אחד..."
+  },
+  "boot": {
+    "welcome": "ברוכים הבאים לפינגו",
+    "tagline": "הופכים עזרה בבית להרפתקה"
+  },
+  "auth": {
+    "signInTitle": "כניסת הורה",
+    "signUpTitle": "יצירת חשבון משפחה",
+    "email": "אימייל",
+    "password": "סיסמה",
+    "signIn": "התחברות",
+    "signUp": "הרשמה",
+    "toSignUp": "אין לכם חשבון? הרשמה",
+    "toSignIn": "כבר יש לכם חשבון? התחברות",
+    "signOut": "התנתקות",
+    "errorGeneric": "משהו השתבש, נסו שוב",
+    "errorInvalid": "אימייל או סיסמה שגויים"
+  },
+  "pin": {
+    "setTitle": "בחרו קוד הורים",
+    "setSubtitle": "קוד בן 4 ספרות שמגן על אזור ההורים",
+    "enterTitle": "הזינו קוד הורים",
+    "confirmTitle": "אישור קוד",
+    "mismatch": "הקודים לא תואמים, נסו שוב",
+    "wrong": "קוד שגוי"
+  },
+  "parent": {
+    "dashboardTitle": "המשפחה שלי",
+    "addChild": "הוספת ילד/ה",
+    "noChildren": "עדיין אין ילדים. בואו נוסיף את הראשון/ה!",
+    "handoff": "מוכנים? תנו את הטלפון ל{{name}} 🎉",
+    "childName": "שם הילד/ה",
+    "ageBand": "גיל",
+    "ageYoung": "6–8",
+    "ageBig": "9–13",
+    "createChild": "יצירת פרופיל",
+    "openChild": "כניסה כ{{name}}",
+    "balance": "מטבעות: {{coins}}"
+  },
+  "onboarding": {
+    "pickPetTitle": "בחרו חבר",
+    "petPenguin": "פינגו הפינגווין",
+    "petLion": "גור האריה",
+    "petCat": "החתול",
+    "petDog": "הכלב",
+    "nameTitle": "איך נקרא לו?",
+    "namePlaceholder": "שם החבר",
+    "dreamTitle": "מה החלום שלכם?",
+    "warmupTitle": "בואו ננסה משימה ראשונה!",
+    "warmupTask": "תגידו שלום ל{{petName}}",
+    "celebrate": "כל הכבוד! התחלתם 🎉"
+  },
+  "home": {
+    "greeting": "היי {{name}}!",
+    "progress": "{{done}} מתוך {{total}}",
+    "helpedHome": "עזרת לבית! 💙",
+    "tapMystery": "מה קיבלת? לחצו על ה־?",
+    "youGot": "קיבלת {{coins}} מטבעות!",
+    "setCompleteTitle": "סיימת את כל המשימות! 🌟",
+    "dailyBox": "תיבת היום שלך",
+    "addTask": "הוספת משימה",
+    "missedYou": "{{petName}} התגעגע אליך!"
+  },
+  "anchors": {
+    "wake": "בוקר",
+    "afterSchool": "אחרי בית הספר",
+    "afternoon": "צהריים",
+    "dinner": "ארוחת ערב",
+    "bedtime": "לפני השינה",
+    "custom": "מתי שנוח"
+  }
+}
